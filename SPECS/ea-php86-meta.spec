@@ -11,7 +11,7 @@
 
 Summary:       Package that installs PHP 8.6
 Name:          %scl_name
-Version:       8.6.0
+Version:       8.6.1
 Vendor:        cPanel, Inc.
 # Doing release_prefix this way for Release allows for OBS-proof versioning, See EA-4590 for more details
 %define        release_prefix 1
@@ -178,5 +178,8 @@ mkdir -p %{buildroot}/opt/cpanel/%{scl}/root/usr/share/locale
 %{_root_sysconfdir}/rpm/macros.%{scl_name_base}-scldevel
 
 %changelog
+* Wed Dec 16 2026 Cory McIntire <cory.mcintire@webpros.com> - 8.6.1-1
+- EA-13708: Update ea-php86 from v8.6.0 to v8.6.1
+
 * Tue Nov 10 2026 Julian Brown <julian.brown@webpros.com> - 8.6.0-1
 - EA4-399: Initial build
